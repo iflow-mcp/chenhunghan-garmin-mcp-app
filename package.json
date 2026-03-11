@@ -1,7 +1,10 @@
 {
-  "name": "garmin-mcp-app",
+  "name": "@iflow-mcp/chenhunghan-garmin-mcp-app",
   "version": "0.4.0",
   "type": "module",
+  "bin": {
+    "iflow-mcp_chenhunghan-garmin-mcp-app": "dist/index.js"
+  },
   "workspaces": [
     "packages/*"
   ],
